@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Learn With AI offers expert tutorials, guides, and AI tool reviews for beginners and professionals. Master artificial intelligence, boost productivity, and explore practical AI applications.">
+<meta name="keywords" content="AI tutorials, AI tools, Learn With AI, artificial intelligence, AI guides, make money with AI, AI productivity">
+<meta name="author" content="Learn With AI">
+
+<!-- Open Graph / Social Media -->
+<meta property="og:title" content="Learn With AI">
+<meta property="og:description" content="Discover AI tools, tech tutorials, and digital guides. Fast, SEO-optimized website.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://abdulwahabyousafzai422-maker.github.io/Learnwith-ai/">
+<meta property="og:image" content="https://via.placeholder.com/1200x630">
+
+<title>Learn With AI</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,sans-serif;line-height:1.6;background:#f9f9f9;color:#333;}
+a{text-decoration:none;color:inherit;}
+.container{width:90%;max-width:1200px;margin:auto;}
+header{background:#0d6efd;color:white;padding:20px 0;text-align:center;}
+nav{display:flex;justify-content:center;background:#0056b3;flex-wrap:wrap;}
+nav a{padding:15px 20px;color:white;transition:background 0.3s;}
+nav a:hover{background:#003d80;}
+section{padding:60px 0;}
+section h2{text-align:center;margin-bottom:20px;color:#0d6efd;}
+.blog-card{background:white;padding:20px;margin:20px 0;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+form{max-width:600px;margin:auto;display:flex;flex-direction:column;}
+form input,form textarea{padding:10px;margin:10px 0;border-radius:5px;border:1px solid #ccc;}
+form button{padding:10px;background:#0d6efd;color:white;border:none;cursor:pointer;border-radius:5px;}
+form button:hover{background:#0056b3;}
+footer{background:#0d6efd;color:white;text-align:center;padding:20px 0;}
+img{max-width:100%;height:auto;border-radius:10px;}
+@media(max-width:768px){nav{flex-direction:column;}}
+.blog-list{display:flex;flex-direction:column;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Learn With AI</h1>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#blog">Blog</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+<div class="container">
+<h2>Welcome to Learn With AI</h2>
+<p>Discover the best AI tools, tech tutorials, and digital guides to boost your knowledge and skills. Our website is fast, responsive, and fully SEO optimized for Google ranking.</p>
+<img src="https://via.placeholder.com/800x400" alt="Learn With AI" loading="lazy">
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<h2>About Learn With AI</h2>
+<p>Learn With AI provides high-quality tutorials and guides on artificial intelligence, technology, and digital tools to help learners grow online.</p>
+<p>Our vision is to become a trusted platform for AI education and digital learning while following best SEO practices to rank high on Google.</p>
+<img src="https://via.placeholder.com/800x400" alt="About Learn With AI" loading="lazy">
+</div>
+</section>
+
+<section id="blog">
+<div class="container">
+<h2>Latest Blog Posts</h2>
+<div class="blog-list" id="blog-list">
+<!-- Blog posts will appear here -->
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<h2>Contact Us</h2>
+<form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+</div>
+</section>
+
+<footer>
+<p>&copy; 2025 Learn With AI. All rights reserved.</p>
+</footer>
+
+<script>
+// Smooth scrolling for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+anchor.addEventListener('click',function(e){
+e.preventDefault();
+document.querySelector(this.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+});
+});
+
+// Blog posts data (20 SEO-optimized posts)
+const blogPosts = [
+{title:"How to Use AI Tools for Beginners", description:"Step-by-step guide to start using AI tools for your projects and business. Perfect for beginners.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"Top 10 Free Online Learning Resources", description:"Explore free resources to learn programming, AI, and digital marketing effectively.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"AI in Everyday Life: 5 Simple Applications", description:"Learn how AI is integrated into everyday tasks and how you can leverage it to make life easier.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"Beginner’s Guide to Machine Learning", description:"Understand the basics of machine learning, key concepts, and how to start your AI journey today.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"Top AI Tools for Content Creation", description:"Discover the best AI tools that can help you create content faster and smarter, boosting productivity.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"Make Money Online Using AI Tools", description:"Learn practical ways to earn money online by using AI tools effectively.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"AI Chatbots for Beginners", description:"A beginner-friendly guide to understanding and using AI chatbots in business and daily life.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"Free AI Tools Every Creator Should Know", description:"Explore top free AI tools that content creators and designers can use to improve productivity.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"AI Automation for Businesses", description:"Learn how AI can automate repetitive tasks in business to save time and increase efficiency.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"Best AI Tools for Students", description:"Discover AI tools that can help students with learning, assignments, and productivity.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"AI in Graphic Design: Tools & Tips", description:"Learn how AI is transforming graphic design with smart tools and tips.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"AI Writing Tools to Boost Productivity", description:"Top AI-powered writing tools that help you create content faster and better.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"How to Use ChatGPT for Business", description:"A practical guide to using ChatGPT in various business scenarios.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"AI Tools for Social Media Marketing", description:"Boost your social media strategy using the best AI marketing tools available.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"Free AI Tools for Graphic Designers", description:"A curated list of free AI tools every graphic designer should try.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"AI-Powered Video Creation Tools", description:"Learn how to create videos quickly using AI-powered video tools.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"Top AI Tools for Freelancers", description:"Discover AI tools that freelancers can use to save time and increase income.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"AI Tools for Writers & Bloggers", description:"Use AI tools to generate ideas, improve content quality, and speed up writing.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"AI Tools for SEO Optimization", description:"Optimize your website and content using the best AI SEO tools available.", url:"#", image:"https://via.placeholder.com/800x400"},
+{title:"Learn AI for Free: Beginner Resources", description:"Start learning artificial intelligence for free with these beginner-friendly resources.", url:"#", image:"https://via.placeholder.com/800x400"}
+];
+
+// Render blog posts
+const blogList = document.getElementById('blog-list');
+blogPosts.forEach(post=>{
+const postDiv = document.createElement('div');
+postDiv.classList.add('blog-card');
+postDiv.setAttribute('itemscope','');
+postDiv.setAttribute('itemtype','https://schema.org/BlogPosting');
+postDiv.innerHTML=`
+<h3 itemprop="headline">${post.title}</h3>
+<img src="${post.image}" alt="${post.title}" loading="lazy" itemprop="image">
+<p itemprop="description">${post.description}</p>
+<a href="${post.url}" itemprop="url">Read More</a>
+`;
+blogList.appendChild(postDiv);
+});
+</script>
+
+</body>
+</html>
